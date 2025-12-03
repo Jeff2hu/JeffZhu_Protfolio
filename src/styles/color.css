@@ -1,0 +1,8 @@
+@theme inline {
+  --color-light-blue: #00ffff;
+  --color-cabinet-color: #0a0a12;
+  --color-cabinet-border: #0088ff;
+  --color-door-color: #111111;
+  --color-door-border: #00ffff;
+  --color-glow-color: rgba(0, 255, 255, 0.5);
+}
